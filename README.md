@@ -2,8 +2,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9E6B&width=600&lines=Welcome+to+my+GitHub!+%F0%9F%91%8B;Hosts%2C+microbes+and+everything+in+between%E2%80%A6+%F0%9F%A6%A0)](https://git.io/typing-svg)
 
-> *"Life began in the water, and I intend to follow it there."* 🌊🦠
-
 <p align="center">
   <img src="https://64.media.tumblr.com/4d253ebcbac40c328a822176d5045913/tumblr_oa4d9xy53A1ro8ysbo1_500.gif" width="400" alt="animated gif">
 </p>
