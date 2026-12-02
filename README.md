@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi there ヾ(๑╹◡╹)ﾉ
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9E6B&width=600&lines=Welcome+to+my+GitHub!+%F0%9F%91%8B;Hosts%2C+microbes+and+everything+in+between%E2%80%A6+%F0%9F%A6%A0)](https://git.io/typing-svg)
+
+> *"Life began in the water, and I intend to follow it there."* 🌊🦠
+
+<p align="center">
+  <img src="GIF-URL-HERE" width="400" alt="description of the gif">
+</p>
 
 <!--
 **hmdiasoliveira/hmdiasoliveira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
