@@ -30,8 +30,7 @@
 ![Oxford Nanopore](https://img.shields.io/badge/Oxford%20Nanopore-0084A9?style=for-the-badge)
 ![LC-MS](https://img.shields.io/badge/LC--MS-6C757D?style=for-the-badge)
 ![GC-MS](https://img.shields.io/badge/GC--MS-6C757D?style=for-the-badge)
-![MALDI-MSI](https://img.shields.io/badge/MALDI--MSI-6C757D?style=for-the-badge)
-![Confocal](https://img.shields.io/badge/Confocal%20microscopy-6C757D?style=for-the-badge)
+![Confocal Microscopy](https://img.shields.io/badge/Confocal%20microscopy-6C757D?style=for-the-badge)
 
 **Bioinformatics**
 
